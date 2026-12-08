@@ -42,5 +42,77 @@ body{
 }
 .nav-menu a:hover{
     color:#fc3b21
+}
+/* 3. Config MAIN */
+#inicio{
+    background-color: #ffbb9c;
+    height: 100vh;
+    padding: 100px 80px;
+}
+#clinica{
+    background-color: #f8ab87;
+    height: 100vh;
+    padding: 100px 80px;
+}
+#farmacia{
+    background-color: #9ccfff;
+    height: 100vh;
+    padding: 100px 80px;
+}
+#contato{
+    background-color: #f79cff;
+    height: 100vh;
+    padding: 100px 80px;
+}
+#duvidas{
+    background-color: #d4ff9c;
+    height: 100vh;
+    padding: 100px 80px;
+}
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* X. Config rodapé */
+#rodape{
+    background-color: rgba(255, 152, 108, 0.25);
+    padding: 64px 80px;
+    display: flex;
+
+    justify-content: space-between;
+}
+#rodape .links-secoes{
+    font-weight: 600;
+}
+#rodape nav a,
+#rodape p{
+    color: 263138;
+    display: block;
+    margin-top: 16px;
+    text-decoration: none;
+}
+#rodape p a{
+    color: #fe503a;
+    text-decoration: none;
 }
