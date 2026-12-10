@@ -9,6 +9,7 @@
 body{
     color: #263138;
     padding-top: 70px;
+
     font-family: 'Montserrat',sans-serif;
     width: 100%;
     font-size: 20px;
@@ -44,10 +45,75 @@ body{
     color:#fc3b21
 }
 /* 3. Config MAIN */
+#container-principal{
+    display: flex;
+    flex-direction: column;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
 #inicio{
-    background-color: #ffbb9c;
-    height: 100vh;
-    padding: 100px 80px;
+    min-height: 100vh;
+    /* Ocupa o minimo de 100% da altura */
+    position: relative;
+    padding: 80px;
+
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+/* faixa laranja */
+#inicio::before{
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    width: 100vw;
+    height: 300px;
+
+/* Ajuste de img */
+    background-image: url('../img/shape.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom center;
+    z-index: -10;
+    left: 50%;
+    transform: translatex(-50%);
+}
+/* config geral */
+.img-secoes{
+    width: 100%;
+    max-width: 600px;
+}
+h1,
+h2{
+    font-weight: 600;
+    font-size: 40px;
+    margin-bottom: 32px;
+}
+
+.paragrafo{
+    line-height: 150%;
+    margin-bottom: 64px;
+}
+
+.botao{
+    background-color: #ff9a6c;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 600;
+    padding: 16px 32px;
+  /*margin-right: 16px;
+    margin-bottom: 16px; */
+    margin: 0 16px 16px 0;
+    text-decoration: none;
+}
+.botao-transparente{
+    background-color: transparent;
+    color: #ff725e;
+    padding: 16px 32px;
+    text-underline-offset: 4px;
+
 }
 #clinica{
     background-color: #f8ab87;
@@ -102,17 +168,44 @@ body{
 
     justify-content: space-between;
 }
-#rodape .links-secoes{
+
+.links-secoes,
+.links-externos{
     font-weight: 600;
 }
+
 #rodape nav a,
 #rodape p{
-    color: 263138;
+    color: #263138;
     display: block;
     margin-top: 16px;
     text-decoration: none;
+    font-weight: normal;
 }
+
+#rodape nav {
+    list-style-type: style none;
+}
+
 #rodape p a{
     color: #fe503a;
     text-decoration: none;
+}
+
+/* Copytight */
+#copyright {
+    background-color:#263138 ;
+    color: #fff;
+    padding: 24px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#copyright a{
+    color:#ff9b6c;
+    text-decoration: none;
+    padding: 0 10px;
 }
