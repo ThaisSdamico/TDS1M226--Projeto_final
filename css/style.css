@@ -116,10 +116,26 @@ h2{
 
 }
 #clinica{
-    background-color: #f8ab87;
-    height: 100vh;
+    display: flex;
     padding: 100px 80px;
 }
+
+#clinica .caixa-texto p {
+    width: 935px;
+    margin-bottom: 15px
+}
+
+#clinica .caixa-texto ul {
+    padding-left: 35px;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+    margin-bottom: 55px;
+}
+
+
 #farmacia{
     background-color: #9ccfff;
     height: 100vh;
