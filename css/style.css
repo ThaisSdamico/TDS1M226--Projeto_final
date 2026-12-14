@@ -1,0 +1,360 @@
+/* 1. Config  de reset (zera margem, espaçamento, borda*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    /* border: solid red 1px; */
+}
+body{
+    color: #263138;
+    padding-top: 70px;
+
+    font-family: 'Montserrat',sans-serif;
+    width: 100%;
+    font-size: 20px;
+}
+/* 2.Menu */
+.menu{
+    background-color: #ff9b6c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+
+    padding: 24px 80px;
+    width: 100vw;
+}
+/* Config menu de navegação */
+.nav-menu ul{
+    display:flex;
+    list-style: none;
+    gap: 32px;
+}
+.nav-menu a{
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s;/* transição de cor*/
+}
+.nav-menu a:hover{
+    color:#fc3b21
+}
+/* 3. Config MAIN */
+#container-principal{
+    display: flex;
+    flex-direction: column;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+#inicio{
+    min-height: 100vh;
+    /* Ocupa o minimo de 100% da altura */
+    position: relative;
+    padding: 80px;
+
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+/* faixa laranja */
+#inicio::before{
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    width: 100vw;
+    height: 300px;
+
+/* Ajuste de img */
+    background-image: url('../img/shape.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom center;
+    z-index: -10;
+    left: 50%;
+    transform: translatex(-50%);
+}
+/* config geral */
+.img-secoes{
+    width: 100%;
+    max-width: 600px;
+}
+h1,
+h2{
+    font-weight: 600;
+    font-size: 40px;
+    margin-bottom: 32px;
+}
+
+.paragrafo{
+    line-height: 150%;
+    margin-bottom: 64px;
+}
+
+.botao{
+    background-color: #ff9a6c;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 600;
+    padding: 16px 32px;
+  /*margin-right: 16px;
+    margin-bottom: 16px; */
+    margin: 0 16px 16px 0;
+    text-decoration: none;
+}
+.botao-transparente{
+    background-color: transparent;
+    color: #ff725e;
+    padding: 16px 32px;
+    text-underline-offset: 4px;
+
+}
+#clinica{
+    display: flex;
+    padding: 100px 80px;
+}
+
+#clinica .caixa-texto p {
+    width: 935px;
+    margin-bottom: 15px
+}
+
+#clinica .caixa-texto ul {
+    padding-left: 35px;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+    margin-bottom: 55px;
+}
+
+
+#farmacia{
+    display: flex;
+    flex-direction: column;
+    align-items: center;      
+    justify-content: center;  
+    text-align: center;       
+    gap: 120px;
+    padding: 100px 80px;
+}
+
+#farmacia .caixa-texto p {
+    width: 935px;
+    margin-bottom: 15px
+}
+
+#contato{
+    display: flex;
+    align-items: start;
+    text-align: start;
+    justify-content: start;
+    padding: 100px 80px;
+}
+#contato .formulario{
+    margin-left: 10%;
+    width: 935px;
+    max-width: 100%
+}
+#contato .formulario label {
+    display: block;
+    margin-top: 16px;
+    font-size: 20px;
+}
+
+#contato .formulario input,
+.formulario textarea {
+    border-color: #ee6e2e;
+    width: 75%;
+    box-sizing: border-box;
+    margin-top: 8px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+#contato .formulario textarea {
+    resize: vertical;
+}
+
+#contato .formulario button {
+    display: flex;
+    margin-top: 30px;
+    padding: 18px 40px;
+    background-color: #ff9f70;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* houver da label */
+#contato .formulario input:hover,
+.formulario textarea:hover {
+  border-color: #fc3b21;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+  border-color: #fc3b21;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 159, 112, 0.3);
+}
+
+#duvidas{
+    display: flex;
+    align-items: center;
+    gap: 64px;
+    padding: 100px 80px;
+}
+
+
+#duvidas .duvidas-conteudo {
+    flex: 1;
+}
+
+
+#duvidas .duvidas-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+
+#duvidas .duvida {
+    border: 1px solid #FF725E;
+    border-radius: 8px;
+    padding: 24px;
+    transition: background-color 0.2s ease;
+}
+
+
+#duvidas .duvida:hover {
+    background-color: rgba(255, 152, 108, 0.06);
+}
+
+
+#duvidas .duvida summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    cursor: pointer;
+    list-style: none;
+}
+
+
+#duvidas .duvida summary::-webkit-details-marker {
+    display: none;
+}
+
+
+#duvidas .duvida summary h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #263138;
+}
+
+
+#duvidas .duvida-seta {
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+
+#duvidas .duvida[open] .duvida-seta {
+    transform: rotate(180deg);
+}
+
+
+#duvidas .duvida-resposta {
+    margin-top: 16px;
+    font-size: 16px;
+    line-height: 150%;
+    color: #263138;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* X. Config rodapé */
+#rodape{
+    background-color: rgba(255, 152, 108, 0.25);
+    padding: 64px 80px;
+    display: flex;
+
+    justify-content: space-between;
+}
+
+.links-secoes,
+.links-externos{
+    font-weight: 600;
+}
+
+#rodape nav a,
+#rodape p{
+    color: #263138;
+    display: block;
+    margin-top: 16px;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+#rodape nav {
+    list-style: none;
+}
+
+#rodape p a{
+    color: #fe503a;
+    text-decoration: none;
+}
+
+/* Copytight */
+#copyright {
+    background-color:#263138 ;
+    color: #fff;
+    padding: 24px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#copyright a{
+    color:#ff9b6c;
+    text-decoration: none;
+    padding: 0 10px;
+}
