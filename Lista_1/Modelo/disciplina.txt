@@ -1,0 +1,12 @@
+class Disciplina:
+
+    def __init__(self, codigo, nome, carga_horaria):
+        self.codigo = codigo
+        self.nome = nome
+        self.carga_horaria = carga_horaria
+
+    def descricao(self):
+        return f"[{self.codigo}] {self.nome} - {self.carga_horaria}h"
+
+    def __str__(self):
+        return self.descricao()
