@@ -115,9 +115,13 @@ h2{
     text-underline-offset: 4px;
 
 }
+.link-transparente{
+    color:#ff725e;
+    text-decoration: none;
+}
 #clinica{
     display: flex;
-    padding: 100px 80px;
+    padding: 180px 80px;
 }
 
 #clinica .caixa-texto p {
@@ -142,8 +146,8 @@ h2{
     align-items: center;      
     justify-content: center;  
     text-align: center;       
-    gap: 120px;
-    padding: 100px 80px;
+    gap: 100px;
+    padding: 120px 80px;
 }
 
 #farmacia .caixa-texto p {
@@ -156,7 +160,7 @@ h2{
     align-items: start;
     text-align: start;
     justify-content: start;
-    padding: 100px 80px;
+    padding: 200px 80px;
 }
 #contato .formulario{
     margin-left: 10%;
@@ -216,15 +220,13 @@ h2{
     display: flex;
     align-items: center;
     gap: 64px;
-    padding: 100px 80px;
+    padding: 180px 80px;
 }
 
 
 #duvidas .duvidas-conteudo {
     flex: 1;
 }
-
-
 #duvidas .duvidas-lista {
     display: flex;
     flex-direction: column;
@@ -233,7 +235,7 @@ h2{
 
 
 #duvidas .duvida {
-    border: 1px solid #FF725E;
+    border: 2px solid #FF725E;
     border-radius: 8px;
     padding: 24px;
     transition: background-color 0.2s ease;
@@ -284,30 +286,6 @@ h2{
     line-height: 150%;
     color: #263138;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* X. Config rodapé */
 #rodape{
